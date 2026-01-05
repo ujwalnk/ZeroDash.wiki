@@ -63,9 +63,7 @@ The key directive here is:
 try_files {path} {path}/ /index.html
 ```
 
-This ensures that:
-- If the requested path does not exist
-- Caddy falls back to serving index.html
+This ensures that: If the requested path does not exists Caddy falls back to serving index.html
 
 ## Other Reverse Proxies
 
